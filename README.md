@@ -1,20 +1,15 @@
 # University Information System 
 
-## Structure
+## Структура
 - `model/` — Проект Visual Paradigm и диаграммы
 - `src/` — сгенерированный код
 - `screenshots/` — скрины выполнения
 
-## Diagrams
-- Class Diagram
-- Use Case Diagram
-- Sequence Diagram
-- State Machine Diagram
+## Диаграммы
+- Class Диаграма
+- Use Case Диаграма
+- Sequence Диаграма
+- State Machine Диаграма
 
-## How to Run
-1. Open `src/` in your IDE (Java).
-2. Compile and run the main class.
-3. Observe console output.
-
-## Tools
-- Visual Paradigm (UML modeling, code generation, reverse engineering)
+## Инструменты
+- Visual Paradigm 
